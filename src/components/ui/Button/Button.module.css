@@ -1,0 +1,216 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all var(--transition-normal);
+  white-space: nowrap;
+  user-select: none;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.button:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--color-focus-ring-glow);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Sizing */
+.sm {
+  min-height: 2.25rem; /* 36px */
+  height: auto;
+  padding: 0.25rem var(--space-sm);
+  font-size: var(--text-label-md);
+  border-radius: var(--radius-full);
+}
+
+.md {
+  min-height: 2.875rem; /* 46px */
+  height: auto;
+  padding: 0.375rem var(--space-lg);
+  font-size: var(--text-title-md);
+  border-radius: var(--radius-full);
+}
+
+.lg {
+  min-height: 3.5rem; /* 56px */
+  height: auto;
+  padding: 0.5rem var(--space-xl);
+  font-size: var(--text-title-lg);
+  border-radius: var(--radius-full);
+}
+
+/* Primary Variant: Metallic Gold Gradient with Specular Sheen */
+.primary {
+  background: linear-gradient(
+    135deg,
+    var(--color-gold-container) 0%,
+    var(--color-gold-primary) 50%,
+    var(--color-champagne-secondary) 100%
+  );
+  color: var(--color-gold-on-primary);
+  box-shadow: var(--shadow-gold);
+}
+
+.primary:hover:not(:disabled) {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: var(--shadow-gold-hover);
+  filter: brightness(1.05);
+}
+
+.primary:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Secondary Variant: Frosted Glass Pill */
+.secondary {
+  background: var(--glass-l1-bg);
+  backdrop-filter: blur(var(--glass-l1-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l1-blur));
+  color: var(--color-text-primary);
+  border-color: var(--color-border-medium);
+  box-shadow: var(--shadow-sm);
+}
+
+.secondary:hover:not(:disabled) {
+  background: var(--color-surface-high);
+  border-color: var(--color-gold-primary);
+  color: var(--color-gold-primary);
+  transform: translateY(-1px);
+}
+
+.secondary:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+/* Outline Variant: Refined Linework */
+.outline {
+  background: transparent;
+  color: var(--color-gold-primary);
+  border-color: var(--color-border-accent);
+}
+
+.outline:hover:not(:disabled) {
+  background: var(--color-surface-low);
+  border-color: var(--color-gold-primary);
+  transform: translateY(-1px);
+}
+
+.outline:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+/* Text Variant: Editorial Understated */
+.text {
+  background: transparent;
+  color: var(--color-text-secondary);
+  padding: 0 var(--space-xs);
+  height: auto;
+}
+
+.text:hover:not(:disabled) {
+  color: var(--color-gold-primary);
+}
+
+/* Inline Icon Wrapper */
+.iconWrapper {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.label {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  max-width: 100%;
+}
+
+@media (max-width: 640px) {
+  .button {
+    white-space: normal;
+    line-height: 1.25;
+    text-align: center;
+  }
+
+  .lg {
+    min-height: 3.25rem; /* 52px */
+    padding: 0.5rem var(--space-md);
+    font-size: 0.95rem;
+  }
+
+  .md {
+    min-height: 2.75rem; /* 44px */
+    padding: 0.375rem var(--space-md);
+    font-size: 0.9rem;
+  }
+}
+
+/* Icon-Only Button Variant: Circular Floating Glass Target */
+.iconButton {
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  border-radius: var(--radius-full);
+  background: var(--glass-l1-bg);
+  backdrop-filter: blur(var(--glass-l1-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l1-blur));
+  border-color: var(--color-border-subtle);
+  color: var(--color-text-primary);
+}
+
+.iconButton.sm {
+  width: 2.25rem;
+  height: 2.25rem;
+}
+
+.iconButton.lg {
+  width: 3.25rem;
+  height: 3.25rem;
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--color-surface-high);
+  color: var(--color-gold-primary);
+  transform: scale(1.05);
+}
+
+.iconButton:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+/* Loading Spinner */
+.spinner {
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+

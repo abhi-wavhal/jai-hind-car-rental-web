@@ -1,0 +1,112 @@
+/* ==========================================================================
+   Jai Hind Car Rental — Base Styles (Phase 2)
+   ========================================================================== */
+
+@import './tokens.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Coordinated Theme Switching Transition (Active strictly during user toggle) */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+  transition: background-color var(--motion-duration-panel) var(--motion-ease-spring),
+              border-color var(--motion-duration-panel) var(--motion-ease-spring),
+              color var(--motion-duration-panel) var(--motion-ease-spring),
+              box-shadow var(--motion-duration-panel) var(--motion-ease-spring) !important;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom Selection Highlight */
+::selection {
+  background-color: var(--color-gold-container);
+  color: var(--color-gold-on-primary);
+}
+
+/* Tabular Numbers for Financial & Technical Data */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Typography Utility Classes */
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+/* Global Focus Ring for Keyboard Users */
+:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   Three Levels of Liquid Glass
+   ========================================================================== */
+
+/* Level 1: Floating glass controls (pills, icon buttons, nav docks) */
+.glass-l1 {
+  background: var(--glass-l1-bg);
+  backdrop-filter: blur(var(--glass-l1-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l1-blur));
+  border: 1px solid var(--glass-l1-border);
+  box-shadow: var(--glass-l1-shadow), var(--glass-specular-rim);
+}
+
+/* Level 2: Frosted content glass (cards, feature panels, forms) */
+.glass-l2 {
+  background: var(--glass-l2-bg);
+  backdrop-filter: blur(var(--glass-l2-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l2-blur));
+  border: 1px solid var(--glass-l2-border);
+  box-shadow: var(--glass-l2-shadow), var(--glass-specular-rim);
+}
+
+/* Level 3: Elevated modal and drawer glass (dialogs, popovers, drawers) */
+.glass-l3 {
+  background: var(--glass-l3-bg);
+  backdrop-filter: blur(var(--glass-l3-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l3-blur));
+  border: 1px solid var(--glass-l3-border);
+  box-shadow: var(--glass-l3-shadow);
+}
+
+/* Fallback for Browsers Without backdrop-filter */
+@supports not ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
+  .glass-l1 {
+    background: var(--glass-l1-bg-fallback);
+  }
+  .glass-l2 {
+    background: var(--glass-l2-bg-fallback);
+  }
+  .glass-l3 {
+    background: var(--glass-l3-bg-fallback);
+  }
+}

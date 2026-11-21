@@ -1,0 +1,101 @@
+.wrapper {
+  display: flex;
+  align-items: flex-start;
+}
+
+.labelContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkboxControl {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-top: 2px;
+}
+
+.hiddenInput {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  margin: 0;
+  pointer-events: none;
+}
+
+.customCheckbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;  /* 20px */
+  height: 1.25rem; /* 20px */
+  border-radius: var(--radius-xs);
+  background: var(--color-surface-lowest);
+  border: 1.5px solid var(--color-border-medium);
+  transition: all var(--transition-fast);
+  color: var(--color-gold-on-primary);
+}
+
+.hiddenInput:focus-visible + .customCheckbox {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 3px var(--color-focus-ring-glow);
+}
+
+.hiddenInput:checked + .customCheckbox {
+  background: var(--color-gold-primary);
+  border-color: var(--color-gold-primary);
+}
+
+.checkIcon {
+  opacity: 0;
+  transform: scale(0.6);
+  transition: all var(--transition-fast);
+}
+
+.hiddenInput:checked + .customCheckbox .checkIcon {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.customCheckbox.hasError {
+  border-color: var(--color-state-error);
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.labelText {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm);
+  color: var(--color-text-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.4;
+}
+
+.description {
+  font-size: var(--text-label-sm);
+  color: var(--color-text-muted);
+}
+
+.errorText {
+  font-size: var(--text-label-sm);
+  color: var(--color-state-error);
+}
+
+.disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.disabled .labelContainer {
+  cursor: not-allowed;
+}
+

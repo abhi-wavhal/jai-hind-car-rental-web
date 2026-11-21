@@ -1,0 +1,284 @@
+.pageContainer {
+  width: 100%;
+  max-width: var(--container-max, 1280px);
+  margin: 0 auto;
+  padding: calc(var(--header-height, 5rem) + var(--space-lg)) var(--container-padding) var(--space-3xl);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .pageContainer {
+    padding: calc(var(--header-height, 5rem) + var(--space-md)) var(--container-padding-mobile) var(--space-2xl);
+  }
+}
+
+.headerBlock {
+  text-align: center;
+  max-width: 48rem;
+  margin: 0 auto var(--space-2xl);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-display-md, 2.5rem);
+  color: var(--color-text-primary);
+  margin: var(--space-xs) 0 var(--space-sm);
+  line-height: 1.15;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* 2-Column Grid: Contact Information & Interactive Form */
+.contactGrid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: var(--space-xl);
+  align-items: start;
+  margin-bottom: var(--space-3xl);
+}
+
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Column: Direct Channels */
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.infoCard {
+  padding: var(--space-xl);
+  border-radius: var(--radius-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.channelList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.channelItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.channelIconCircle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-gold-primary);
+  flex-shrink: 0;
+}
+
+.channelContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.channelLabel {
+  font-family: var(--font-sans);
+  font-size: var(--text-label-sm, 0.75rem);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.channelLink {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg, 1.05rem);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.channelLink:hover {
+  color: var(--color-gold-primary);
+}
+
+.channelNote {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm, 0.8rem);
+  color: var(--color-text-secondary);
+}
+
+/* Service Areas Card */
+.serviceHubsCard {
+  padding: var(--space-xl);
+  border-radius: var(--radius-xl);
+}
+
+.cardSectionTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-sm, 1.25rem);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-sm) 0;
+}
+
+.hubsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  margin-top: var(--space-xs);
+}
+
+.hubChip {
+  padding: 0.35rem var(--space-sm);
+  border-radius: var(--radius-full);
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2xs);
+}
+
+.hubDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-gold-primary);
+}
+
+/* Right Column: Enquiry Form */
+.formCard {
+  padding: var(--space-2xl) var(--space-xl);
+  border-radius: var(--radius-xl);
+}
+
+.formTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-md, 1.5rem);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-2xs) 0;
+}
+
+.formSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm);
+  color: var(--color-text-secondary);
+  margin: 0 0 var(--space-lg) 0;
+  line-height: 1.45;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+}
+
+.fieldLabel {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm, 0.85rem);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+}
+
+.fieldInput,
+.fieldSelect,
+.fieldTextarea {
+  width: 100%;
+  padding: 0.75rem var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--color-surface-low, rgba(20, 20, 24, 0.6));
+  border: 1px solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  color: var(--color-text-primary);
+  outline: none;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  box-sizing: border-box;
+}
+
+:global([data-theme="light"]) .fieldInput,
+:global([data-theme="light"]) .fieldSelect,
+:global([data-theme="light"]) .fieldTextarea {
+  background: rgba(255, 255, 255, 0.85);
+  border-color: rgba(140, 103, 47, 0.2);
+  color: var(--color-text-primary);
+}
+
+.fieldInput:focus,
+.fieldSelect:focus,
+.fieldTextarea:focus {
+  border-color: var(--color-gold-primary);
+  box-shadow: 0 0 0 3px var(--color-focus-ring-glow);
+}
+
+.fieldError {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-state-error);
+  margin: 0;
+}
+
+.formDisclaimer {
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+  font-size: 0.785rem;
+  color: var(--color-text-secondary);
+  line-height: 1.4;
+  margin: var(--space-2xs) 0 0 0;
+}
+
+@media (max-width: 640px) {
+  .infoCard,
+  .serviceHubsCard,
+  .formCard {
+    padding: var(--space-xl) var(--space-md);
+  }
+}
+
+.desktopOnlyText {
+  display: inline;
+}
+
+.mobileOnlyText {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  .desktopOnlyText {
+    display: none;
+  }
+
+  .mobileOnlyText {
+    display: inline;
+  }
+}
+

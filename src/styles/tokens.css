@@ -1,0 +1,300 @@
+/* ==========================================================================
+   Jai Hind Car Rental — Centralized Design Tokens (Phase 2)
+   Themes:
+     - Dark: Obsidian & Champagne Glass
+     - Light: Porcelain & Pearl Glass
+   Typography: Playfair Display (Headings) + Manrope (Body/UI)
+   ========================================================================== */
+
+:root {
+  /* Common Font Families */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Typography Scale */
+  --text-display-lg: 3.5rem;      /* 56px */
+  --line-display-lg: 1.14;        /* 64px */
+  --tracking-display-lg: -0.02em;
+
+  --text-display-md: 2.625rem;    /* 42px */
+  --line-display-md: 1.2;         /* 50px */
+  --tracking-display-md: -0.015em;
+
+  --text-headline-lg: 2rem;       /* 32px */
+  --line-headline-lg: 1.25;       /* 40px */
+  --tracking-headline-lg: -0.01em;
+
+  --text-headline-md: 1.625rem;   /* 26px */
+  --line-headline-md: 1.3;        /* 34px */
+
+  --text-headline-sm: 1.25rem;    /* 20px */
+  --line-headline-sm: 1.4;        /* 28px */
+
+  --text-title-lg: 1.125rem;      /* 18px */
+  --line-title-lg: 1.45;          /* 26px */
+
+  --text-title-md: 1rem;          /* 16px */
+  --line-title-md: 1.5;           /* 24px */
+
+  --text-body-lg: 1.0625rem;      /* 17px */
+  --line-body-lg: 1.55;           /* 26px */
+
+  --text-body-md: 0.9375rem;      /* 15px */
+  --line-body-md: 1.5;            /* 22px */
+
+  --text-body-sm: 0.8125rem;      /* 13px */
+  --line-body-sm: 1.45;           /* 18px */
+
+  --text-label-md: 0.75rem;       /* 12px */
+  --line-label-md: 1.35;          /* 16px */
+  --tracking-label-md: 0.06em;
+
+  --text-label-sm: 0.6875rem;     /* 11px */
+  --line-label-sm: 1.3;           /* 14px */
+  --tracking-label-sm: 0.08em;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Spacing (8pt Spatial Grid) */
+  --space-3xs: 0.125rem;   /* 2px */
+  --space-2xs: 0.25rem;    /* 4px */
+  --space-xs: 0.5rem;      /* 8px */
+  --space-sm: 0.75rem;     /* 12px */
+  --space-md: 1rem;        /* 16px */
+  --space-lg: 1.5rem;      /* 24px */
+  --space-xl: 2rem;        /* 32px */
+  --space-2xl: 3rem;       /* 48px */
+  --space-3xl: 4rem;       /* 64px */
+
+  /* Border Radii */
+  --radius-xs: 0.25rem;    /* 4px */
+  --radius-sm: 0.5rem;     /* 8px */
+  --radius-md: 0.75rem;    /* 12px */
+  --radius-lg: 1rem;       /* 16px */
+  --radius-xl: 1.5rem;     /* 24px */
+  --radius-full: 9999px;
+
+  /* Container Architecture */
+  --container-max: 80rem;         /* 1280px matching Stitch max-w-7xl */
+  --container-padding: var(--space-xl); /* 32px on desktop */
+  --container-padding-mobile: var(--space-md); /* 16px on mobile */
+
+  /* Master iOS-Inspired Motion System */
+  --motion-duration-micro: 140ms;
+  --motion-duration-standard: 220ms;
+  --motion-duration-panel: 320ms;
+  --motion-ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-scale-press: scale(0.98);
+  --motion-scale-hover: scale(1.015);
+
+  /* Transitions & Animation Easing */
+  --transition-fast: 140ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-normal: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-smooth: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   THEME: Obsidian & Champagne Glass (Dark — Default)
+   ========================================================================== */
+:root,
+[data-theme="dark"] {
+  /* Canvas & Background */
+  --color-bg: #111317;
+  --color-bg-deep: #0c0e11;
+  --color-bg-secondary: #171a1f;
+
+  /* Surface Container Hierarchy */
+  --color-surface-lowest: #0c0e11;
+  --color-surface-low: #1a1c1f;
+  --color-surface: #1e2023;
+  --color-surface-high: #282a2d;
+  --color-surface-highest: #333538;
+  --color-surface-bright: #37393d;
+
+  /* Editorial Typography Colors */
+  --color-text-primary: #e2e2e6;
+  --color-text-ivory: #f5f1e8;
+  --color-text-secondary: #d3c4b4;
+  --color-text-muted: #92918d;
+  --color-text-inverse: #1d1b16;
+
+  /* Brand Metallic & Gold Spectrum */
+  --color-gold-primary: #f0be78;
+  --color-gold-container: #b88b4a;
+  --color-gold-dark: #b88b4a;
+  --color-champagne-secondary: #e3c27e;
+  --color-champagne-highlight: #e2c17d;
+  --color-gold-soft: #f0ddaf;
+  --color-gold-on-primary: #140c00;
+
+  /* Structural Borders & Linework */
+  --color-border-subtle: rgba(255, 255, 255, 0.10);
+  --color-border-medium: rgba(255, 255, 255, 0.16);
+  --color-border-accent: rgba(240, 190, 120, 0.30);
+  --color-divider: rgba(255, 255, 255, 0.08);
+
+  /* Three Levels of Smoky Liquid Glass */
+  /* Level 1: Floating glass controls (pills, icon buttons, nav docks) */
+  --glass-l1-bg: rgba(17, 22, 28, 0.72);
+  --glass-l1-bg-fallback: #161a20;
+  --glass-l1-border: rgba(255, 255, 255, 0.16);
+  --glass-l1-blur: 24px;
+  --glass-l1-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+
+  /* Level 2: Frosted content glass (cards, feature panels, forms) */
+  --glass-l2-bg: rgba(23, 30, 38, 0.72);
+  --glass-l2-bg-fallback: #1a2028;
+  --glass-l2-border: rgba(255, 255, 255, 0.10);
+  --glass-l2-blur: 22px;
+  --glass-l2-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+
+  /* Level 3: Elevated modal and drawer glass (dialogs, popovers, drawers) */
+  --glass-l3-bg: rgba(13, 17, 22, 0.88);
+  --glass-l3-bg-fallback: #10141a;
+  --glass-l3-border: rgba(226, 193, 125, 0.22);
+  --glass-l3-blur: 30px;
+  --glass-l3-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.80), 0 0 0 1px rgba(226, 193, 125, 0.18);
+
+  /* Specular Rim Reflection */
+  --glass-specular-rim: inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+  --glass-specular-gold: inset 0 1px 0 0 rgba(240, 190, 120, 0.35);
+  --glass-specular-highlight: inset 0 1px 1px 0 rgba(255, 255, 255, 0.22);
+  --glass-specular-highlight-scrolled: inset 0 1px 1px 0 rgba(255, 255, 255, 0.28);
+
+  /* Scrolled Floating Dock Glass (Obsidian Translucent, Never Solid) */
+  --glass-dock-scrolled-bg: rgba(17, 22, 28, 0.82);
+  --glass-dock-scrolled-border: rgba(255, 255, 255, 0.18);
+  --glass-dock-scrolled-shadow: 0 16px 36px -4px rgba(0, 0, 0, 0.55), 0 6px 16px -2px rgba(0, 0, 0, 0.30);
+
+  /* Focus & State Indicators */
+  --color-focus-ring: #f0be78;
+  --color-focus-ring-glow: rgba(240, 190, 120, 0.35);
+  --color-state-success: #168a4a;
+  --color-state-error: #ffb4ab;
+  --color-state-disabled-bg: rgba(255, 255, 255, 0.05);
+  --color-state-disabled-text: rgba(255, 255, 255, 0.35);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.55);
+  --shadow-gold: 0 4px 20px rgba(184, 139, 74, 0.32);
+  --shadow-gold-hover: 0 6px 28px rgba(240, 190, 120, 0.45);
+}
+
+/* ==========================================================================
+   THEME: Porcelain & Pearl Glass (Light)
+   ========================================================================== */
+[data-theme="light"] {
+  /* Canvas & Background */
+  --color-bg: #f3f0e9;
+  --color-bg-deep: #ebe7dd;
+  --color-bg-secondary: #faf8f5;
+
+  /* Surface Container Hierarchy */
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #f9f7f2;
+  --color-surface: #f0ede5;
+  --color-surface-high: #eae5da;
+  --color-surface-highest: #ddd8cc;
+  --color-surface-bright: #ffffff;
+
+  /* Editorial Typography Colors */
+  --color-text-primary: #211f1a;
+  --color-text-ivory: #1d1b16;
+  --color-text-secondary: #524d45;
+  --color-text-muted: #5e574c;
+  --color-text-inverse: #f5f1e8;
+
+  /* Brand Metallic & Gold Spectrum */
+  --color-gold-primary: #6c4d1d;
+  --color-gold-container: #6e4b14;
+  --color-gold-dark: #52370c;
+  --color-champagne-secondary: #6c4d1d;
+  --color-champagne-highlight: #8c672f;
+  --color-gold-soft: #f5ead7;
+  --color-gold-on-primary: #ffffff;
+
+  /* Structural Borders & Linework */
+  --color-border-subtle: rgba(83, 65, 37, 0.12);
+  --color-border-medium: rgba(83, 65, 37, 0.18);
+  --color-border-accent: rgba(140, 103, 47, 0.32);
+  --color-divider: rgba(83, 65, 37, 0.08);
+
+  /* Three Levels of Pearl Liquid Glass */
+  /* Level 1: Floating glass controls (pills, icon buttons, nav docks) */
+  --glass-l1-bg: rgba(255, 255, 255, 0.78);
+  --glass-l1-bg-fallback: #faf9f6;
+  --glass-l1-border: rgba(255, 255, 255, 0.90);
+  --glass-l1-blur: 24px;
+  --glass-l1-shadow: 0 10px 30px rgba(54, 43, 24, 0.06);
+
+  /* Level 2: Frosted content glass (cards, feature panels, forms) */
+  --glass-l2-bg: rgba(255, 254, 251, 0.85);
+  --glass-l2-bg-fallback: #f8f6f1;
+  --glass-l2-border: rgba(140, 103, 47, 0.14);
+  --glass-l2-blur: 22px;
+  --glass-l2-shadow: 0 14px 34px rgba(54, 43, 24, 0.08);
+
+  /* Level 3: Elevated modal and drawer glass (dialogs, popovers, drawers) */
+  --glass-l3-bg: rgba(255, 255, 255, 0.95);
+  --glass-l3-bg-fallback: #ffffff;
+  --glass-l3-border: rgba(140, 103, 47, 0.22);
+  --glass-l3-blur: 28px;
+  --glass-l3-shadow: 0 20px 44px -8px rgba(54, 43, 24, 0.14), 0 0 0 1px rgba(140, 103, 47, 0.15);
+
+  /* Specular Rim Reflection */
+  --glass-specular-rim: inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+  --glass-specular-gold: inset 0 1px 0 0 rgba(220, 196, 143, 0.45);
+  --glass-specular-highlight: inset 0 1px 1px 0 rgba(255, 255, 255, 0.90);
+  --glass-specular-highlight-scrolled: inset 0 1px 1px 0 rgba(255, 255, 255, 0.98);
+
+  /* Scrolled Floating Dock Glass (Porcelain Translucent, Never Solid) */
+  --glass-dock-scrolled-bg: rgba(255, 255, 255, 0.86);
+  --glass-dock-scrolled-border: rgba(184, 139, 74, 0.28);
+  --glass-dock-scrolled-shadow: 0 14px 34px rgba(54, 43, 24, 0.12), 0 4px 12px rgba(54, 43, 24, 0.06);
+
+  /* Focus & State Indicators */
+  --color-focus-ring: #8c672f;
+  --color-focus-ring-glow: rgba(140, 103, 47, 0.25);
+  --color-state-success: #1b7a43;
+  --color-state-error: #ba1a1a;
+  --color-state-disabled-bg: rgba(83, 65, 37, 0.05);
+  --color-state-disabled-text: rgba(83, 65, 37, 0.38);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(54, 43, 24, 0.05);
+  --shadow-md: 0 8px 24px rgba(54, 43, 24, 0.08);
+  --shadow-lg: 0 16px 40px rgba(54, 43, 24, 0.12);
+  --shadow-gold: 0 4px 18px rgba(140, 103, 47, 0.25);
+  --shadow-gold-hover: 0 6px 26px rgba(140, 103, 47, 0.35);
+}
+
+/* ==========================================================================
+   Reduced Motion Accessibility
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  :root {
+    --motion-duration-micro: 0.01ms;
+    --motion-duration-standard: 0.01ms;
+    --motion-duration-panel: 0.01ms;
+    --motion-scale-press: none;
+    --motion-scale-hover: none;
+  }
+}
+

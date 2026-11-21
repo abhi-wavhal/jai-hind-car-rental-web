@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad_maruti-fronx-white" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="60%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#08090b"/>
+    </linearGradient>
+
+    <!-- Radial Studio Spotlight -->
+    <radialGradient id="spotlight_maruti-fronx-white" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e0ecff" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#e0ecff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Car Body Metallic Gradient -->
+    <linearGradient id="bodyGrad_maruti-fronx-white" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="45%" stop-color="#ecf0f5"/>
+      <stop offset="100%" stop-color="#c8d3e2"/>
+    </linearGradient>
+
+    <!-- Glass Tint Gradient -->
+    <linearGradient id="glassGrad_maruti-fronx-white" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2a3342" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#111722" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Gold Accent Metallic -->
+    <linearGradient id="goldGrad_maruti-fronx-white" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0be78"/>
+      <stop offset="100%" stop-color="#b88b4a"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadow -->
+    <filter id="shadow_maruti-fronx-white" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Canvas Background -->
+  <rect width="800" height="500" fill="url(#bgGrad_maruti-fronx-white)"/>
+  <rect width="800" height="500" fill="url(#spotlight_maruti-fronx-white)"/>
+
+  <!-- Studio Floor Line & Grid Perspective -->
+  <line x1="60" y1="380" x2="740" y2="380" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
+  <line x1="120" y1="420" x2="680" y2="420" stroke="rgba(240, 190, 120, 0.12)" stroke-width="1"/>
+  <ellipse cx="400" cy="385" rx="280" ry="22" fill="#000000" opacity="0.6" filter="blur(10px)"/>
+
+  <!-- Vehicle Silhouette Geometry (Body Style: Coupe SUV) -->
+  <g filter="url(#shadow_maruti-fronx-white)" transform="translate(40, 30)">
+    
+      <!-- Coupe-SUV Muscular Profile & High Clearance -->
+      <path d="M 130 310 C 145 260, 185 240, 260 220 L 360 170 C 400 155, 490 155, 550 175 C 600 195, 630 230, 650 270 L 660 320 C 660 340, 630 350, 595 350 L 175 350 C 145 350, 125 335, 130 310 Z" fill="url(#bodyGrad_maruti-fronx-white)" stroke="rgba(255, 255, 255, 0.5)" stroke-width="2"/>
+      <!-- Roof Rails -->
+      <path d="M 350 162 L 530 165" stroke="#b88b4a" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Glasshouse -->
+      <path d="M 270 215 L 365 175 C 395 165, 475 165, 540 180 C 565 195, 580 210, 585 215 Z" fill="url(#glassGrad_maruti-fronx-white)" stroke="rgba(240, 190, 120, 0.4)" stroke-width="1.5"/>
+      <!-- Cladding & Raised Wheels -->
+      <circle cx="220" cy="340" r="42" fill="#14171e" stroke="url(#goldGrad_maruti-fronx-white)" stroke-width="3"/>
+      <circle cx="220" cy="340" r="22" fill="#282d38" stroke="rgba(255, 255, 255, 0.4)" stroke-width="2"/>
+      <circle cx="505" cy="340" r="42" fill="#14171e" stroke="url(#goldGrad_maruti-fronx-white)" stroke-width="3"/>
+      <circle cx="505" cy="340" r="22" fill="#282d38" stroke="rgba(255, 255, 255, 0.4)" stroke-width="2"/>
+      <path d="M 645 285 L 660 295 L 640 305 Z" fill="#ffd485"/>
+      <path d="M 135 300 L 150 300 L 145 315 Z" fill="#e03030"/>
+    
+  </g>
+
+  <!-- Ground Shadows under Wheels -->
+  <ellipse cx="250" cy="385" rx="55" ry="12" fill="#050608" opacity="0.9"/>
+  <ellipse cx="550" cy="385" rx="55" ry="12" fill="#050608" opacity="0.9"/>
+
+  <!-- Top Left Category & Badge Pill -->
+  <g transform="translate(36, 32)">
+    <rect width="180" height="30" rx="15" fill="rgba(30, 32, 35, 0.75)" stroke="rgba(240, 190, 120, 0.3)" stroke-width="1"/>
+    <circle cx="16" cy="15" r="5" fill="#F8F9FA"/>
+    <text x="30" y="19" font-family="'Manrope', system-ui, sans-serif" font-size="11" font-weight="600" fill="#f0be78" letter-spacing="1">COMPACT URBAN SUV</text>
+  </g>
+
+  <!-- Top Right Brand & Photography Notice -->
+  <g transform="translate(764, 32)">
+    <text x="0" y="14" text-anchor="end" font-family="'Playfair Display', Georgia, serif" font-size="13" font-style="italic" fill="#e3c27e">Jai Hind Car Rental</text>
+    <rect x="-170" y="24" width="170" height="22" rx="4" fill="rgba(184, 139, 74, 0.15)" stroke="rgba(240, 190, 120, 0.25)" stroke-width="1"/>
+    <text x="-85" y="39" text-anchor="middle" font-family="'Manrope', system-ui, sans-serif" font-size="9" font-weight="600" fill="#d3c4b4" letter-spacing="0.5">PHOTOGRAPHY PENDING</text>
+  </g>
+
+  <!-- Bottom Left Vehicle Info Overlay -->
+  <g transform="translate(40, 448)">
+    <text x="0" y="0" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="600" fill="#f5f1e8">Maruti Suzuki Fronx</text>
+    <text x="0" y="20" font-family="'Manrope', system-ui, sans-serif" font-size="12" font-weight="500" fill="#d3c4b4">Arctic White • Year 2026 • 5 Seats • Manual</text>
+  </g>
+
+  <!-- Bottom Right 24h Clock Indicator -->
+  <g transform="translate(760, 462)">
+    <text x="0" y="0" text-anchor="end" font-family="'Manrope', system-ui, sans-serif" font-size="11" font-weight="600" fill="#f0be78" letter-spacing="0.5">24-HR RENTAL (12 PM – 12 PM)</text>
+  </g>
+</svg>

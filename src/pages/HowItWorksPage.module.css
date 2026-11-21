@@ -1,0 +1,188 @@
+.pageContainer {
+  width: 100%;
+  max-width: var(--container-max, 1280px);
+  margin: 0 auto;
+  padding: calc(var(--header-height, 5rem) + var(--space-lg)) var(--container-padding) var(--space-3xl);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .pageContainer {
+    padding: calc(var(--header-height, 5rem) + var(--space-md)) var(--container-padding-mobile) var(--space-2xl);
+  }
+}
+
+.headerBlock {
+  text-align: center;
+  max-width: 48rem;
+  margin: 0 auto var(--space-2xl);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-display-md, 2.5rem);
+  color: var(--color-text-primary);
+  margin: var(--space-xs) 0 var(--space-sm);
+  line-height: 1.15;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* 24-Hour Rental Clock Notice Panel */
+.clockCard {
+  padding: var(--space-xl);
+  border-radius: var(--radius-xl);
+  margin-bottom: var(--space-2xl);
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  background: linear-gradient(
+    135deg,
+    var(--glass-l2-bg) 0%,
+    rgba(184, 139, 74, 0.1) 100%
+  );
+  border: 1px solid var(--color-border-accent);
+}
+
+@media (max-width: 768px) {
+  .clockCard {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.clockIconCircle {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-gold-primary);
+  flex-shrink: 0;
+}
+
+.clockTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-sm, 1.25rem);
+  color: var(--color-text-primary);
+  margin: 0 0 0.25rem 0;
+}
+
+.clockDesc {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.45;
+}
+
+/* Steps Sequence */
+.stepsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-3xl);
+}
+
+.stepCard {
+  padding: var(--space-xl);
+  border-radius: var(--radius-xl);
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: var(--space-lg);
+  align-items: center;
+  transition: transform var(--motion-duration-standard) var(--motion-ease-spring),
+              border-color var(--motion-duration-standard);
+}
+
+.stepCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-gold-primary);
+}
+
+@media (max-width: 640px) {
+  .stepCard {
+    grid-template-columns: 1fr;
+    gap: var(--space-sm);
+  }
+}
+
+.stepNumberCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stepNumber {
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gold-primary);
+  line-height: 1;
+}
+
+.stepContent {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.stepTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-sm, 1.25rem);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.stepDescription {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Bottom Actions Banner */
+.bottomBanner {
+  padding: var(--space-2xl) var(--space-xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.bannerTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-lg, 1.875rem);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.bannerSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  color: var(--color-text-secondary);
+  max-width: 38rem;
+  margin: 0;
+}
+
+.bannerActions {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: var(--space-xs);
+}
+

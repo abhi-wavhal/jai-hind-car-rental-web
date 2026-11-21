@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#111317" stroke="#B88B4A" stroke-width="2"/>
+  <circle cx="32" cy="32" r="24" stroke="#F0BE78" stroke-width="1" stroke-dasharray="2 2"/>
+  <text x="32" y="38" font-family="'Playfair Display', Georgia, serif" font-size="18" font-weight="700" fill="#F0BE78" text-anchor="middle">JH</text>
+</svg>
+

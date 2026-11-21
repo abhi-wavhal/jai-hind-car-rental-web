@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad_maruti-swift-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14171d"/>
+      <stop offset="60%" stop-color="#0d0f13"/>
+      <stop offset="100%" stop-color="#08090b"/>
+    </linearGradient>
+
+    <!-- Radial Studio Spotlight -->
+    <radialGradient id="spotlight_maruti-swift-red" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e03030" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#e03030" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Car Body Metallic Gradient -->
+    <linearGradient id="bodyGrad_maruti-swift-red" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#ea3542"/>
+      <stop offset="45%" stop-color="#c01c28"/>
+      <stop offset="100%" stop-color="#780c14"/>
+    </linearGradient>
+
+    <!-- Glass Tint Gradient -->
+    <linearGradient id="glassGrad_maruti-swift-red" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#2a3342" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#111722" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Gold Accent Metallic -->
+    <linearGradient id="goldGrad_maruti-swift-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0be78"/>
+      <stop offset="100%" stop-color="#b88b4a"/>
+    </linearGradient>
+
+    <!-- Subtle Drop Shadow -->
+    <filter id="shadow_maruti-swift-red" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#000000" flood-opacity="0.85"/>
+    </filter>
+  </defs>
+
+  <!-- Studio Canvas Background -->
+  <rect width="800" height="500" fill="url(#bgGrad_maruti-swift-red)"/>
+  <rect width="800" height="500" fill="url(#spotlight_maruti-swift-red)"/>
+
+  <!-- Studio Floor Line & Grid Perspective -->
+  <line x1="60" y1="380" x2="740" y2="380" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
+  <line x1="120" y1="420" x2="680" y2="420" stroke="rgba(240, 190, 120, 0.12)" stroke-width="1"/>
+  <ellipse cx="400" cy="385" rx="280" ry="22" fill="#000000" opacity="0.6" filter="blur(10px)"/>
+
+  <!-- Vehicle Silhouette Geometry (Body Style: Sporty Hatchback) -->
+  <g filter="url(#shadow_maruti-swift-red)" transform="translate(40, 30)">
+    
+      <!-- Sporty Compact Hatchback Silhouette -->
+      <path d="M 150 330 C 160 280, 200 250, 280 235 L 360 185 C 400 170, 480 170, 540 190 C 585 210, 615 245, 635 290 L 640 330 C 640 350, 610 355, 580 355 L 190 355 C 160 355, 145 345, 150 330 Z" fill="url(#bodyGrad_maruti-swift-red)" stroke="rgba(255, 150, 150, 0.4)" stroke-width="2"/>
+      <!-- Floating Black Roof & Tapered Glasshouse -->
+      <path d="M 290 230 L 365 190 C 395 178, 470 178, 530 195 C 555 210, 570 225, 575 230 Z" fill="url(#glassGrad_maruti-swift-red)" stroke="rgba(240, 190, 120, 0.3)" stroke-width="1.5"/>
+      <!-- Sporty Wheels -->
+      <circle cx="230" cy="350" r="38" fill="#14171e" stroke="url(#goldGrad_maruti-swift-red)" stroke-width="3"/>
+      <circle cx="230" cy="350" r="19" fill="#282d38" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+      <circle cx="485" cy="350" r="38" fill="#14171e" stroke="url(#goldGrad_maruti-swift-red)" stroke-width="3"/>
+      <circle cx="485" cy="350" r="19" fill="#282d38" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+      <path d="M 620 295 L 635 305 L 620 315 Z" fill="#ffd485"/>
+      <path d="M 155 315 L 170 315 L 165 330 Z" fill="#ff6060"/>
+    
+  </g>
+
+  <!-- Ground Shadows under Wheels -->
+  <ellipse cx="250" cy="385" rx="55" ry="12" fill="#050608" opacity="0.9"/>
+  <ellipse cx="550" cy="385" rx="55" ry="12" fill="#050608" opacity="0.9"/>
+
+  <!-- Top Left Category & Badge Pill -->
+  <g transform="translate(36, 32)">
+    <rect width="180" height="30" rx="15" fill="rgba(30, 32, 35, 0.75)" stroke="rgba(240, 190, 120, 0.3)" stroke-width="1"/>
+    <circle cx="16" cy="15" r="5" fill="#C01C28"/>
+    <text x="30" y="19" font-family="'Manrope', system-ui, sans-serif" font-size="11" font-weight="600" fill="#f0be78" letter-spacing="1">COMPACT HATCHBACK</text>
+  </g>
+
+  <!-- Top Right Brand & Photography Notice -->
+  <g transform="translate(764, 32)">
+    <text x="0" y="14" text-anchor="end" font-family="'Playfair Display', Georgia, serif" font-size="13" font-style="italic" fill="#e3c27e">Jai Hind Car Rental</text>
+    <rect x="-170" y="24" width="170" height="22" rx="4" fill="rgba(184, 139, 74, 0.15)" stroke="rgba(240, 190, 120, 0.25)" stroke-width="1"/>
+    <text x="-85" y="39" text-anchor="middle" font-family="'Manrope', system-ui, sans-serif" font-size="9" font-weight="600" fill="#d3c4b4" letter-spacing="0.5">PHOTOGRAPHY PENDING</text>
+  </g>
+
+  <!-- Bottom Left Vehicle Info Overlay -->
+  <g transform="translate(40, 448)">
+    <text x="0" y="0" font-family="'Playfair Display', Georgia, serif" font-size="22" font-weight="600" fill="#f5f1e8">Maruti Suzuki Swift</text>
+    <text x="0" y="20" font-family="'Manrope', system-ui, sans-serif" font-size="12" font-weight="500" fill="#d3c4b4">Solid Fire Red • Year 2022 • 5 Seats • Manual</text>
+  </g>
+
+  <!-- Bottom Right 24h Clock Indicator -->
+  <g transform="translate(760, 462)">
+    <text x="0" y="0" text-anchor="end" font-family="'Manrope', system-ui, sans-serif" font-size="11" font-weight="600" fill="#f0be78" letter-spacing="0.5">24-HR RENTAL (12 PM – 12 PM)</text>
+  </g>
+</svg>

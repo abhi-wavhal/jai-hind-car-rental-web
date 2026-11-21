@@ -1,0 +1,398 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-12T07:44:55.556Z",
+  "vehicles": {
+    "jh-baleno-black-2026": {
+      "vehicleId": "jh-baleno-black-2026",
+      "folder": "baleno-black",
+      "modelLabel": "Maruti Suzuki Baleno (Celestial Black)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/baleno-black/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-baleno-black-2026-01",
+          "src": "/images/vehicles/baleno-black/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-black/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Baleno (Celestial Black) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-baleno-black-2026-02",
+          "src": "/images/vehicles/baleno-black/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-black/02-left-side.webp",
+          "alt": "Maruti Suzuki Baleno (Celestial Black) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-baleno-black-2026-03",
+          "src": "/images/vehicles/baleno-black/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-black/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Baleno (Celestial Black) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-baleno-black-2026-04",
+          "src": "/images/vehicles/baleno-black/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-black/04-right-side.webp",
+          "alt": "Maruti Suzuki Baleno (Celestial Black) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-baleno-white-2026": {
+      "vehicleId": "jh-baleno-white-2026",
+      "folder": "baleno-white",
+      "modelLabel": "Maruti Suzuki Baleno (Arctic White)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/baleno-white/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-baleno-white-2026-01",
+          "src": "/images/vehicles/baleno-white/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-white/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Baleno (Arctic White) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-baleno-white-2026-02",
+          "src": "/images/vehicles/baleno-white/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-white/02-left-side.webp",
+          "alt": "Maruti Suzuki Baleno (Arctic White) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-baleno-white-2026-03",
+          "src": "/images/vehicles/baleno-white/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-white/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Baleno (Arctic White) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-baleno-white-2026-04",
+          "src": "/images/vehicles/baleno-white/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/baleno-white/04-right-side.webp",
+          "alt": "Maruti Suzuki Baleno (Arctic White) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-ertiga-black-2026": {
+      "vehicleId": "jh-ertiga-black-2026",
+      "folder": "ertiga-black",
+      "modelLabel": "Maruti Suzuki Ertiga (Prime Oxford Blue / Black)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/ertiga-black/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-ertiga-black-2026-01",
+          "src": "/images/vehicles/ertiga-black/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-black/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Ertiga (Prime Oxford Blue / Black) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-ertiga-black-2026-02",
+          "src": "/images/vehicles/ertiga-black/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-black/02-left-side.webp",
+          "alt": "Maruti Suzuki Ertiga (Prime Oxford Blue / Black) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-ertiga-black-2026-03",
+          "src": "/images/vehicles/ertiga-black/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-black/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Ertiga (Prime Oxford Blue / Black) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-ertiga-black-2026-04",
+          "src": "/images/vehicles/ertiga-black/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-black/04-right-side.webp",
+          "alt": "Maruti Suzuki Ertiga (Prime Oxford Blue / Black) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-ertiga-white-2026": {
+      "vehicleId": "jh-ertiga-white-2026",
+      "folder": "ertiga-white",
+      "modelLabel": "Maruti Suzuki Ertiga (Arctic White)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/ertiga-white/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-ertiga-white-2026-01",
+          "src": "/images/vehicles/ertiga-white/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-white/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Ertiga (Arctic White) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-ertiga-white-2026-02",
+          "src": "/images/vehicles/ertiga-white/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-white/02-left-side.webp",
+          "alt": "Maruti Suzuki Ertiga (Arctic White) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-ertiga-white-2026-03",
+          "src": "/images/vehicles/ertiga-white/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-white/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Ertiga (Arctic White) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-ertiga-white-2026-04",
+          "src": "/images/vehicles/ertiga-white/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/ertiga-white/04-right-side.webp",
+          "alt": "Maruti Suzuki Ertiga (Arctic White) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-fronx-black-2026": {
+      "vehicleId": "jh-fronx-black-2026",
+      "folder": "fronx-black",
+      "modelLabel": "Maruti Suzuki Fronx (Bluish Black)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/fronx-black/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-fronx-black-2026-01",
+          "src": "/images/vehicles/fronx-black/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-black/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Fronx (Bluish Black) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-fronx-black-2026-02",
+          "src": "/images/vehicles/fronx-black/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-black/02-left-side.webp",
+          "alt": "Maruti Suzuki Fronx (Bluish Black) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-fronx-black-2026-03",
+          "src": "/images/vehicles/fronx-black/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-black/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Fronx (Bluish Black) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-fronx-black-2026-04",
+          "src": "/images/vehicles/fronx-black/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-black/04-right-side.webp",
+          "alt": "Maruti Suzuki Fronx (Bluish Black) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-fronx-white-2026": {
+      "vehicleId": "jh-fronx-white-2026",
+      "folder": "fronx-white",
+      "modelLabel": "Maruti Suzuki Fronx (Arctic White)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/fronx-white/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-fronx-white-2026-01",
+          "src": "/images/vehicles/fronx-white/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-white/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Fronx (Arctic White) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-fronx-white-2026-02",
+          "src": "/images/vehicles/fronx-white/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-white/02-left-side.webp",
+          "alt": "Maruti Suzuki Fronx (Arctic White) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-fronx-white-2026-03",
+          "src": "/images/vehicles/fronx-white/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-white/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Fronx (Arctic White) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-fronx-white-2026-04",
+          "src": "/images/vehicles/fronx-white/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/fronx-white/04-right-side.webp",
+          "alt": "Maruti Suzuki Fronx (Arctic White) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-swift-red-2022": {
+      "vehicleId": "jh-swift-red-2022",
+      "folder": "swift-red",
+      "modelLabel": "Maruti Suzuki Swift (Solid Fire Red)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/swift-red/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-swift-red-2022-01",
+          "src": "/images/vehicles/swift-red/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/swift-red/01-front-three-quarter.webp",
+          "alt": "Maruti Suzuki Swift (Solid Fire Red) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-swift-red-2022-02",
+          "src": "/images/vehicles/swift-red/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/swift-red/02-left-side.webp",
+          "alt": "Maruti Suzuki Swift (Solid Fire Red) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-swift-red-2022-03",
+          "src": "/images/vehicles/swift-red/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/swift-red/03-rear-three-quarter.webp",
+          "alt": "Maruti Suzuki Swift (Solid Fire Red) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-swift-red-2022-04",
+          "src": "/images/vehicles/swift-red/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/swift-red/04-right-side.webp",
+          "alt": "Maruti Suzuki Swift (Solid Fire Red) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    },
+    "jh-thar-black-2023": {
+      "vehicleId": "jh-thar-black-2023",
+      "folder": "thar-black",
+      "modelLabel": "Mahindra Thar (Stealth Black)",
+      "imageCount": 4,
+      "primaryImage": "/images/vehicles/thar-black/01-front-three-quarter.webp",
+      "gallery": [
+        {
+          "id": "jh-thar-black-2023-01",
+          "src": "/images/vehicles/thar-black/01-front-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/thar-black/01-front-three-quarter.webp",
+          "alt": "Mahindra Thar (Stealth Black) — Front Three-Quarter",
+          "angle": "front-three-quarter",
+          "angleLabel": "Front Three-Quarter",
+          "order": 1,
+          "isPrimary": true
+        },
+        {
+          "id": "jh-thar-black-2023-02",
+          "src": "/images/vehicles/thar-black/02-left-side.webp",
+          "thumbnailSrc": "/images/vehicles/thar-black/02-left-side.webp",
+          "alt": "Mahindra Thar (Stealth Black) — Left-Side Profile",
+          "angle": "left-side",
+          "angleLabel": "Left-Side Profile",
+          "order": 2,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-thar-black-2023-03",
+          "src": "/images/vehicles/thar-black/03-rear-three-quarter.webp",
+          "thumbnailSrc": "/images/vehicles/thar-black/03-rear-three-quarter.webp",
+          "alt": "Mahindra Thar (Stealth Black) — Rear Three-Quarter",
+          "angle": "rear-three-quarter",
+          "angleLabel": "Rear Three-Quarter",
+          "order": 3,
+          "isPrimary": false
+        },
+        {
+          "id": "jh-thar-black-2023-04",
+          "src": "/images/vehicles/thar-black/04-right-side.webp",
+          "thumbnailSrc": "/images/vehicles/thar-black/04-right-side.webp",
+          "alt": "Mahindra Thar (Stealth Black) — Right-Side Profile",
+          "angle": "right-side",
+          "angleLabel": "Right-Side Profile",
+          "order": 4,
+          "isPrimary": false
+        }
+      ]
+    }
+  }
+}

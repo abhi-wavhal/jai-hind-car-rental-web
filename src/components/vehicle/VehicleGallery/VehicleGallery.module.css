@@ -1,0 +1,359 @@
+/**
+ * VehicleGallery — In-Card Multi-Angle Interactive Gallery Styles
+ * Supports Dark (Obsidian & Champagne Glass) and Light (Porcelain & Pearl Glass) themes.
+ */
+
+.galleryContainer {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface-sunken, rgba(16, 16, 18, 0.95));
+  border-radius: var(--radius-md, 12px) var(--radius-md, 12px) 0 0;
+  overflow: hidden;
+}
+
+:global([data-theme='light']) .galleryContainer {
+  background: #f4f4f6;
+}
+
+.viewport {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  aspect-ratio: 16 / 10;
+  transition: opacity 200ms ease, transform 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Category Badge overlay */
+.badgeOverlay {
+  position: absolute;
+  top: var(--space-sm, 0.75rem);
+  left: var(--space-sm, 0.75rem);
+  z-index: 3;
+}
+
+/* "View All Photos" / Lightbox Trigger Button */
+.viewAllButton {
+  position: absolute;
+  top: var(--space-sm, 0.75rem);
+  right: var(--space-sm, 0.75rem);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.65rem;
+  border-radius: 9999px;
+  background: var(--glass-l2-bg, rgba(20, 20, 24, 0.8));
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--glass-l2-border, rgba(255, 255, 255, 0.16));
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 180ms ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+:global([data-theme='light']) .viewAllButton {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  color: #1a1a1f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.viewAllButton:hover,
+.viewAllButton:focus-visible {
+  background: var(--color-gold-primary);
+  border-color: var(--color-gold-primary);
+  color: #141416;
+  outline: none;
+  transform: translateY(-1px);
+}
+
+/* Floating Navigation Arrows */
+.navArrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--glass-l2-bg, rgba(22, 22, 26, 0.78));
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--glass-l2-border, rgba(255, 255, 255, 0.14));
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  opacity: 0;
+  transition: all 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.navArrow::after {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+}
+
+:global([data-theme='light']) .navArrow {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Show arrows on card hover or keyboard focus */
+.galleryContainer:hover .navArrow,
+.navArrow:focus-visible {
+  opacity: 1;
+}
+
+/* Always visible on touch devices */
+@media (hover: none) {
+  .navArrow {
+    opacity: 0.9;
+  }
+}
+
+.navArrow:hover,
+.navArrow:focus-visible {
+  background: var(--color-gold-primary);
+  border-color: var(--color-gold-primary);
+  color: #141416;
+  outline: none;
+  transform: translateY(-50%) scale(1.08);
+}
+
+.arrowPrev {
+  left: 0.5rem;
+}
+
+.arrowNext {
+  right: 0.5rem;
+}
+
+/* Angle & Counter Floating Badge */
+.metaOverlay {
+  position: absolute;
+  bottom: 2rem;
+  left: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 2;
+  pointer-events: none;
+  gap: 0.5rem;
+}
+
+.angleBadge {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: rgba(14, 14, 18, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: var(--color-gold-primary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 60%;
+}
+
+:global([data-theme='light']) .angleBadge {
+  background: rgba(255, 255, 255, 0.9);
+  color: #926600;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.counterBadge {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: rgba(14, 14, 18, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f5f5f7;
+  white-space: nowrap;
+}
+
+:global([data-theme='light']) .counterBadge {
+  background: rgba(255, 255, 255, 0.9);
+  color: #1a1a1f;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Thumbnail Dot / Micro Strip */
+.dotStrip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.5rem;
+  background: var(--color-surface-low, rgba(20, 20, 24, 0.6));
+  border-top: 1px solid var(--color-border-subtle, rgba(255, 255, 255, 0.06));
+}
+
+:global([data-theme='light']) .dotStrip {
+  background: #fbfbfd;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dotButton {
+  width: 24px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--color-border-medium, rgba(255, 255, 255, 0.2));
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 180ms ease;
+}
+
+:global([data-theme='light']) .dotButton {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.dotButton:hover,
+.dotButton:focus-visible {
+  background: var(--color-gold-primary);
+  outline: none;
+}
+
+.dotActive {
+  width: 36px;
+  background: var(--color-gold-primary) !important;
+  box-shadow: 0 0 6px rgba(212, 175, 55, 0.4);
+}
+
+/* Representative Vehicle Notice Badge */
+.noticeBadge {
+  position: absolute;
+  bottom: 0.35rem;
+  left: 0.35rem;
+  right: 0.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: var(--radius-sm, 6px);
+  background: rgba(12, 14, 17, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--color-border-subtle, rgba(255, 255, 255, 0.1));
+  font-family: var(--font-sans);
+  font-size: 0.65rem;
+  font-weight: var(--font-weight-medium, 500);
+  letter-spacing: 0.02em;
+  color: var(--color-text-secondary);
+  z-index: 2;
+  pointer-events: none;
+  text-align: center;
+  line-height: 1.2;
+}
+
+:global([data-theme="light"]) .noticeBadge {
+  background: rgba(255, 255, 255, 0.90);
+  border-color: rgba(200, 160, 90, 0.35);
+  color: var(--color-text-secondary);
+}
+
+.noticeDot {
+  width: 6px;
+  height: 6px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--color-gold-primary);
+}
+
+/* Graceful Fallback Container when photos fail */
+.fallbackContainer {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--space-md);
+  background: var(--color-surface-low, #161a20);
+  border-radius: var(--radius-md, 12px);
+  z-index: 1;
+}
+
+:global([data-theme="light"]) .fallbackContainer {
+  background: var(--color-surface, #f0ede5);
+}
+
+.fallbackIconCircle {
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glass-l1-bg, rgba(255, 255, 255, 0.08));
+  border: 1px solid var(--color-border-subtle, rgba(255, 255, 255, 0.15));
+  color: var(--color-gold-primary, #f0be78);
+  margin-bottom: var(--space-xs);
+}
+
+:global([data-theme="light"]) .fallbackIconCircle {
+  background: rgba(108, 77, 29, 0.08);
+  border-color: rgba(108, 77, 29, 0.2);
+  color: var(--color-gold-primary, #6c4d1d);
+}
+
+.fallbackTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-title-md, 0.95rem);
+  font-weight: var(--font-weight-semibold, 600);
+  color: var(--color-text-primary, #e2e2e6);
+  margin: 0 0 0.25rem 0;
+}
+
+.fallbackSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm, 0.8rem);
+  color: var(--color-text-secondary, #92918d);
+  max-width: 260px;
+  margin: 0;
+  line-height: 1.4;
+}

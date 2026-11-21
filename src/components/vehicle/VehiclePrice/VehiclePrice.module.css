@@ -1,0 +1,97 @@
+.priceContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.125rem;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  min-height: 1.25rem;
+}
+
+.listPrice {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--color-gold-container);
+  letter-spacing: -0.01em;
+}
+
+.savingsBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.5rem;
+  border-radius: var(--radius-full);
+  background: rgba(184, 139, 74, 0.18);
+  border: 1px solid rgba(240, 190, 120, 0.35);
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.02em;
+  color: var(--color-gold-primary);
+}
+
+.mainRow {
+  display: flex;
+  align-items: baseline;
+  gap: 0.375rem;
+}
+
+.offerPrice {
+  font-family: var(--font-serif);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gold-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.durationSuffix {
+  font-family: var(--font-sans);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  letter-spacing: 0.02em;
+}
+
+.rentalBasis {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.01em;
+  margin-top: 0.125rem;
+}
+
+.basisDot {
+  color: var(--color-gold-container);
+  opacity: 0.6;
+}
+
+/* Size Variants */
+.sm .offerPrice {
+  font-size: 1.25rem;
+}
+.sm .durationSuffix {
+  font-size: 0.75rem;
+}
+
+.md .offerPrice {
+  font-size: 1.625rem;
+}
+.md .durationSuffix {
+  font-size: 0.8125rem;
+}
+
+.lg .offerPrice {
+  font-size: 2.25rem;
+}
+.lg .durationSuffix {
+  font-size: 1rem;
+}
+

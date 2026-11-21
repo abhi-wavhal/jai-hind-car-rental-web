@@ -1,0 +1,373 @@
+/* ==========================================================================
+   Header Component Styles — Refined Phase 3.1 & iOS-Inspired Motion
+   ========================================================================== */
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: var(--space-sm) var(--space-md) 0;
+  pointer-events: none;
+  transition: padding var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+@media (min-width: 1024px) {
+  .header {
+    padding: var(--space-md) var(--space-xl) 0;
+  }
+}
+
+/* Floating Liquid Glass Dock */
+.dock {
+  pointer-events: auto;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  height: 4.5rem; /* 72px uncompacted */
+  padding: 0 var(--space-md);
+  border-radius: var(--radius-full);
+  background: var(--glass-l1-bg);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid var(--glass-l1-border);
+  box-shadow: var(--glass-specular-highlight), var(--glass-l1-shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  position: relative;
+  overflow: hidden;
+  transition: height var(--motion-duration-standard) var(--motion-ease-spring),
+              background var(--motion-duration-standard) var(--motion-ease-spring),
+              backdrop-filter var(--motion-duration-standard) var(--motion-ease-spring),
+              -webkit-backdrop-filter var(--motion-duration-standard) var(--motion-ease-spring),
+              border-color var(--motion-duration-standard) var(--motion-ease-spring),
+              box-shadow var(--motion-duration-standard) var(--motion-ease-spring),
+              padding var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+/* Subtle Specular Top Reflection Hairline */
+.dock::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 6%;
+  right: 6%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.45) 30%,
+    rgba(240, 190, 120, 0.5) 50%,
+    rgba(255, 255, 255, 0.45) 70%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+[data-theme="light"] .dock::before {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.9) 30%,
+    rgba(184, 139, 74, 0.4) 50%,
+    rgba(255, 255, 255, 0.9) 70%,
+    transparent 100%
+  );
+}
+
+@media (min-width: 1024px) {
+  .dock {
+    padding: 0 var(--space-xl);
+  }
+}
+
+.scrolled .dock {
+  height: 4rem; /* 64px compacted */
+  background: var(--glass-dock-scrolled-bg);
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border-color: var(--glass-dock-scrolled-border);
+  box-shadow: var(--glass-specular-highlight-scrolled), var(--glass-dock-scrolled-shadow);
+}
+
+/* Authentic Brand Wordmark */
+.brand {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  user-select: none;
+  transition: opacity var(--motion-duration-micro) var(--motion-ease-out),
+              transform var(--motion-duration-micro) var(--motion-ease-out);
+}
+
+.brand:hover {
+  opacity: 0.92;
+}
+
+.brand:active {
+  transform: var(--motion-scale-press);
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.brandTitle {
+  font-family: var(--font-serif);
+  font-size: 1.1875rem;
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.04em;
+  color: var(--color-gold-primary);
+  text-transform: uppercase;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+.brandTagline {
+  font-family: var(--font-sans);
+  font-size: 0.5rem; /* 8px */
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-semibold);
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .brandTitle {
+    font-size: 1rem;
+  }
+  .brandTagline {
+    font-size: 0.4375rem; /* 7px */
+    letter-spacing: 0.12em;
+  }
+}
+
+/* Desktop Navigation */
+.desktopNav {
+  display: none;
+  align-items: center;
+  gap: 1.75rem; /* 28px matching Stitch gap-7 */
+}
+
+@media (min-width: 1100px) {
+  .desktopNav {
+    display: flex;
+  }
+}
+
+.navItem {
+  position: relative;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  padding: var(--space-2xs) 0;
+  transition: color var(--motion-duration-standard) var(--motion-ease-spring),
+              transform var(--motion-duration-micro) var(--motion-ease-out);
+}
+
+.navItem:hover {
+  color: var(--color-gold-primary);
+}
+
+.navItem:active {
+  transform: var(--motion-scale-press);
+}
+
+.navItem:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 4px;
+  border-radius: var(--radius-xs);
+}
+
+.navItem::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-gold-primary);
+  border-radius: var(--radius-full);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+.navItemActive {
+  color: var(--color-gold-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.navItemActive::after {
+  transform: scaleX(1);
+}
+
+/* Right Action Cluster */
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* Theme Toggle Button */
+.themeButton {
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: var(--radius-full);
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  color: var(--color-gold-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: background var(--motion-duration-standard) var(--motion-ease-spring),
+              transform var(--motion-duration-micro) var(--motion-ease-spring),
+              border-color var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+.themeButton:hover {
+  background: var(--color-surface-high);
+  transform: var(--motion-scale-hover);
+  border-color: var(--color-border-accent);
+}
+
+.themeButton:active {
+  transform: var(--motion-scale-press);
+}
+
+.themeButton:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.themeIcon {
+  font-size: 1.25rem;
+  transition: transform var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+.themeButton:hover .themeIcon {
+  transform: rotate(15deg);
+}
+
+/* Desktop CTA Link */
+.desktopCtaLink {
+  text-decoration: none;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem 1.375rem;
+  border-radius: var(--radius-full);
+  background: linear-gradient(
+    135deg,
+    var(--color-gold-container) 0%,
+    var(--color-gold-primary) 50%,
+    var(--color-champagne-secondary) 100%
+  );
+  color: var(--color-gold-on-primary);
+  font-family: var(--font-sans);
+  font-size: var(--text-title-md);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.02em;
+  box-shadow: var(--shadow-gold);
+  cursor: pointer;
+  user-select: none;
+  transition: all var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+@media (min-width: 640px) {
+  .desktopCtaLink {
+    display: inline-flex;
+  }
+}
+
+.desktopCtaLink:hover {
+  box-shadow: var(--shadow-gold-hover);
+  transform: translateY(-1px) var(--motion-scale-hover);
+  filter: brightness(1.05);
+}
+
+.desktopCtaLink:active {
+  transform: translateY(0) var(--motion-scale-press);
+}
+
+.desktopCtaLink:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+/* Mobile & Tablet Hamburger Trigger */
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem;
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all var(--motion-duration-standard) var(--motion-ease-spring);
+}
+
+@media (min-width: 1100px) {
+  .hamburger {
+    display: none;
+  }
+}
+
+.hamburger:hover {
+  background: var(--color-surface-high);
+  border-color: var(--color-border-accent);
+}
+
+.hamburger:active {
+  transform: var(--motion-scale-press);
+}
+
+.hamburger:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 2px;
+}
+
+.hamburgerBar {
+  width: 1.25rem;
+  height: 2px;
+  background-color: var(--color-text-primary);
+  border-radius: var(--radius-full);
+  transition: transform var(--motion-duration-standard) var(--motion-ease-spring),
+              opacity var(--motion-duration-micro) var(--motion-ease-out),
+              background-color var(--motion-duration-standard) var(--motion-ease-spring);
+  transform-origin: center;
+}
+
+.hamburgerActive .hamburgerBar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+  background-color: var(--color-gold-primary);
+}
+
+.hamburgerActive .hamburgerBar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.hamburgerActive .hamburgerBar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+  background-color: var(--color-gold-primary);
+}

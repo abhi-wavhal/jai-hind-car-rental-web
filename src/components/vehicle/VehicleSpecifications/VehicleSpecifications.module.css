@@ -1,0 +1,82 @@
+.specGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-xs);
+  width: 100%;
+}
+
+.chip {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.375rem 0.5rem;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-low);
+  border: 1px solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm);
+  color: var(--color-text-secondary);
+  transition: border-color var(--motion-duration-standard) var(--motion-ease-spring),
+              background-color var(--motion-duration-standard) var(--motion-ease-spring);
+  min-height: 2.125rem;
+}
+
+.chip span:first-child {
+  font-size: 1.125rem;
+  color: var(--color-gold-primary);
+  flex-shrink: 0;
+}
+
+.chipLabel {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.8125rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: -0.01em;
+}
+
+.colorDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-medium);
+  flex-shrink: 0;
+}
+
+/* Confirmed Powertrain Highlight */
+.confirmedChip {
+  border-color: rgba(240, 190, 120, 0.35);
+  background: rgba(184, 139, 74, 0.08);
+}
+
+.confirmedChip .chipLabel {
+  color: var(--color-gold-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* Pending Powertrain Info */
+.pendingChip {
+  border-style: dashed;
+}
+
+.pendingBadge {
+  color: var(--color-gold-container);
+  font-weight: var(--font-weight-bold);
+  font-size: 0.875rem;
+  line-height: 1;
+  margin-left: -0.125rem;
+}
+
+/* Detailed Variant */
+.detailed {
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-sm);
+}
+
+@media (max-width: 640px) {
+  .detailed {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+

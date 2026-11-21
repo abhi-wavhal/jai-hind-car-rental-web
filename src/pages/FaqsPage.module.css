@@ -1,0 +1,174 @@
+.pageContainer {
+  width: 100%;
+  max-width: var(--container-max, 1280px);
+  margin: 0 auto;
+  padding: calc(var(--header-height, 5rem) + var(--space-lg)) var(--container-padding) var(--space-3xl);
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .pageContainer {
+    padding: calc(var(--header-height, 5rem) + var(--space-md)) var(--container-padding-mobile) var(--space-2xl);
+  }
+}
+
+.headerBlock {
+  text-align: center;
+  max-width: 48rem;
+  margin: 0 auto var(--space-2xl);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: var(--text-display-md, 2.5rem);
+  color: var(--color-text-primary);
+  margin: var(--space-xs) 0 var(--space-sm);
+  line-height: 1.15;
+}
+
+.subtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-lg);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Category Tabs */
+.tabRow {
+  display: flex;
+  justify-content: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-xl);
+}
+
+.tabButton {
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-full);
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.tabButton:hover {
+  color: var(--color-gold-primary);
+  border-color: var(--color-border-accent);
+}
+
+.tabActive {
+  background: var(--color-surface-high) !important;
+  color: var(--color-gold-primary) !important;
+  border-color: var(--color-gold-primary) !important;
+  box-shadow: 0 0 12px rgba(240, 190, 120, 0.2);
+}
+
+/* Accordion Group */
+.accordionList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 52rem;
+  margin: 0 auto var(--space-3xl);
+}
+
+.accordionItem {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+  background: var(--glass-l1-bg);
+  transition: border-color var(--transition-fast);
+}
+
+.accordionItemOpen {
+  border-color: var(--color-gold-primary);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.accordionTrigger {
+  width: 100%;
+  padding: var(--space-md) var(--space-lg);
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-sans);
+  font-size: var(--text-title-md, 1rem);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+  transition: color var(--transition-fast);
+}
+
+.accordionTrigger:hover {
+  color: var(--color-gold-primary);
+}
+
+.accordionTrigger:focus-visible {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: -2px;
+}
+
+.chevronIcon {
+  color: var(--color-gold-primary);
+  font-size: 1.25rem;
+  transition: transform var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.chevronRotated {
+  transform: rotate(180deg);
+}
+
+.accordionContent {
+  padding: 0 var(--space-lg) var(--space-md);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md, 0.95rem);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* Bottom CTA Card */
+.bottomCard {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: var(--space-2xl) var(--space-xl);
+  border-radius: var(--radius-xl);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.cardTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-lg, 1.875rem);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.cardSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md);
+  color: var(--color-text-secondary);
+  max-width: 36rem;
+  margin: 0;
+}
+
+.cardActions {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: var(--space-xs);
+}
+

@@ -1,0 +1,59 @@
+.panel {
+  position: relative;
+  border-radius: var(--radius-lg);
+  color: var(--color-text-primary);
+  transition: all var(--transition-normal);
+  overflow: hidden;
+}
+
+/* Level 1: Floating glass controls (pills, icon buttons, nav docks) */
+.level1 {
+  background: var(--glass-l1-bg);
+  backdrop-filter: blur(var(--glass-l1-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l1-blur));
+  border: 1px solid var(--glass-l1-border);
+  box-shadow: var(--glass-l1-shadow), var(--glass-specular-rim);
+}
+
+/* Level 2: Frosted content glass (cards, feature panels, forms) */
+.level2 {
+  background: var(--glass-l2-bg);
+  backdrop-filter: blur(var(--glass-l2-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l2-blur));
+  border: 1px solid var(--glass-l2-border);
+  box-shadow: var(--glass-l2-shadow), var(--glass-specular-rim);
+}
+
+/* Level 3: Elevated modal and drawer glass (dialogs, popovers, drawers) */
+.level3 {
+  background: var(--glass-l3-bg);
+  backdrop-filter: blur(var(--glass-l3-blur));
+  -webkit-backdrop-filter: blur(var(--glass-l3-blur));
+  border: 1px solid var(--glass-l3-border);
+  box-shadow: var(--glass-l3-shadow);
+}
+
+/* Interactive Card Option (Subtle lift + Gold specular edge) */
+.interactive {
+  cursor: pointer;
+}
+
+.interactive:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-border-accent);
+  box-shadow: var(--shadow-lg), var(--glass-specular-gold);
+}
+
+/* Fallback for browsers without backdrop-filter */
+@supports not ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
+  .level1 {
+    background: var(--glass-l1-bg-fallback);
+  }
+  .level2 {
+    background: var(--glass-l2-bg-fallback);
+  }
+  .level3 {
+    background: var(--glass-l3-bg-fallback);
+  }
+}
+

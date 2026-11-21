@@ -1,0 +1,436 @@
+/* ==========================================================================
+   Jai Hind Car Rental — Vehicle Detail Page (Phase 5)
+   Showroom-grade luxury presentation adhering to Liquid Glass design tokens.
+   ========================================================================== */
+
+.pageRoot {
+  width: 100%;
+  min-height: calc(100vh - 5rem);
+  padding: calc(var(--header-height, 5rem) + var(--space-lg)) var(--container-padding) var(--space-3xl);
+  max-width: var(--container-max, 1280px);
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .pageRoot {
+    padding: calc(var(--header-height, 5rem) + var(--space-md)) var(--container-padding-mobile) 6rem;
+  }
+}
+
+/* Breadcrumbs Bar */
+.breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm, 0.85rem);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+}
+
+.breadcrumbLink {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+.breadcrumbLink:hover {
+  color: var(--color-gold-primary);
+}
+
+.breadcrumbDivider {
+  color: var(--color-border-accent);
+  opacity: 0.6;
+}
+
+.breadcrumbCurrent {
+  color: var(--color-gold-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+/* Main Showroom Hero Grid (Gallery on Left, Commercial Panel on Right) */
+.showroomGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--space-xl);
+  align-items: start;
+  margin-bottom: var(--space-3xl);
+}
+
+@media (max-width: 1024px) {
+  .showroomGrid {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+  }
+}
+
+/* Gallery Column */
+.galleryColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+.galleryWrapper {
+  border-radius: var(--radius-lg, 16px);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border-subtle);
+}
+
+/* Rental Assurance Panel */
+.assuranceCard {
+  padding: var(--space-lg);
+}
+
+.assuranceTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-sm, 1.25rem);
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-md) 0;
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.assuranceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+@media (max-width: 640px) {
+  .assuranceGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.assuranceItem {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+}
+
+.assuranceIcon {
+  color: var(--color-gold-primary);
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.assuranceHeading {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md, 0.95rem);
+  font-weight: var(--font-weight-semibold, 600);
+  color: var(--color-text-primary);
+  margin: 0 0 0.2rem 0;
+}
+
+.assuranceDesc {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-sm, 0.825rem);
+  color: var(--color-text-secondary);
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Commercial Booking Column */
+.commercialColumn {
+  position: sticky;
+  top: calc(var(--header-height, 5rem) + var(--space-md));
+}
+
+.commercialCard {
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+}
+
+@media (max-width: 640px) {
+  .commercialCard {
+    padding: var(--space-lg);
+  }
+}
+
+.badgeRow {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  flex-wrap: wrap;
+}
+
+.headerBlock {
+  border-bottom: 1px solid var(--color-divider);
+  padding-bottom: var(--space-md);
+}
+
+.confirmedTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-display-md, 2.25rem);
+  line-height: 1.15;
+  color: var(--color-text-primary);
+  margin: 0 0 var(--space-xs) 0;
+}
+
+.modelSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md, 0.95rem);
+  color: var(--color-text-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  margin: 0;
+}
+
+.colorDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border-medium);
+  flex-shrink: 0;
+}
+
+/* Pricing Panel */
+.pricingPanel {
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+/* Specifications Grid */
+.specsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.specsTitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-label-md, 0.75rem);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.specsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-sm);
+}
+
+.specItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--glass-l1-bg);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.specIcon {
+  color: var(--color-gold-primary);
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+.specContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.specLabel {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.specValue {
+  font-size: 0.85rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-text-primary);
+}
+
+/* CTA Action Box */
+.ctaBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.whatsappButton {
+  width: 100%;
+  text-decoration: none;
+}
+
+.ctaSubtext {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+  margin: 0;
+}
+
+.allCarsLink {
+  text-align: center;
+  text-decoration: none;
+  margin-top: var(--space-xs);
+}
+
+/* Related Vehicles Section */
+.relatedSection {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-2xl);
+  border-top: 1px solid var(--color-divider);
+}
+
+.relatedHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-xl);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.relatedTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-lg, 1.875rem);
+  color: var(--color-text-primary);
+  margin: 0 0 0.35rem 0;
+}
+
+.relatedSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md, 0.95rem);
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+.relatedGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-lg);
+}
+
+@media (max-width: 1024px) {
+  .relatedGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .relatedGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile Sticky Bottom Bar */
+.mobileStickyBar {
+  display: none;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--glass-dock-scrolled-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid var(--color-border-medium);
+  padding: 0.75rem var(--container-padding-mobile);
+  z-index: 40;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.4);
+  gap: var(--space-sm);
+  box-sizing: border-box;
+}
+
+.mobileStickyBar > a {
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+  .mobileStickyBar {
+    display: flex;
+  }
+}
+
+.stickyPrice {
+  display: flex;
+  flex-direction: column;
+}
+
+.stickyAmount {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gold-primary);
+}
+
+.stickyClock {
+  font-size: 0.7rem;
+  color: var(--color-text-muted);
+}
+
+/* Not Found View */
+.notFoundWrapper {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.notFoundCard {
+  max-width: 500px;
+  width: 100%;
+  padding: var(--space-2xl);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.notFoundIconCircle {
+  width: 5rem;
+  height: 5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--glass-l1-bg);
+  border: 1px solid var(--color-border-accent);
+  color: var(--color-gold-primary);
+}
+
+.notFoundTitle {
+  font-family: var(--font-serif);
+  font-size: var(--text-headline-md, 1.75rem);
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.notFoundSubtitle {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-md, 0.95rem);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.notFoundActions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: var(--space-sm);
+}
+
