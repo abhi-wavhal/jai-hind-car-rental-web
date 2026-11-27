@@ -28,10 +28,21 @@
         }
       })();
     </script>
+    <!-- Botpress Webchat — Jai Hind Car Rental AI Assistant -->
+    <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <!-- Botpress Webchat Script — initialized once globally -->
+    <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+    <script>
+      fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/b2f085a3-940b-4a8a-bdcf-15818253b25e/config")
+        .then((res) => res.json())
+        .then(({ webchat }) =>
+          VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "b2f085a3-940b-4a8a-bdcf-15818253b25e" })
+        )
+    </script>
   </body>
 </html>
 

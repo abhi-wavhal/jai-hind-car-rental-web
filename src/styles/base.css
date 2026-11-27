@@ -110,3 +110,23 @@ html.theme-transitioning *::after {
     background: var(--glass-l3-bg-fallback);
   }
 }
+
+/* ==========================================================================
+   Professional Smooth Scrolling
+   Applied to anchor/section navigation only.
+   Does not affect React Router page transitions.
+   Reduced-motion override already declared in tokens.css:
+     @media (prefers-reduced-motion: reduce) { scroll-behavior: auto !important; }
+   ========================================================================== */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Scroll margin compensates for the fixed floating navigation dock.
+   Dock height: 72px (default) + padding: ~16px top = ~88px.
+   Using 6rem (96px) provides comfortable clearance with extra breathing room. */
+section[id],
+div[id],
+main[id] {
+  scroll-margin-top: 6rem;
+}
